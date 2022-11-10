@@ -1,4 +1,4 @@
-Welcome to the avahi wiki!
+# Welcome to the avahi wiki!
 
 - Avahi [main page](https://www.avahi.org/)
 - Mailing [list archives](https://lists.freedesktop.org/archives/avahi/)
