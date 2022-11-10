@@ -8,8 +8,12 @@ Reviewed by @pemensik
 - https://github.com/lathiat/avahi/pull/384
 - https://github.com/lathiat/avahi/pull/309
 - https://github.com/lathiat/avahi/pull/282
+- https://github.com/lathiat/avahi/pull/136
+- https://github.com/lathiat/avahi/pull/138
+- https://github.com/lathiat/avahi/pull/163
+- https://github.com/lathiat/avahi/pull/115
 
 # new features
 
 - https://github.com/lathiat/avahi/pull/152
--
+- https://github.com/lathiat/avahi/pull/204
