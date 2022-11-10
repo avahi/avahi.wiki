@@ -1,0 +1,6 @@
+- https://github.com/lathiat/avahi/pull/387
+- https://github.com/lathiat/avahi/pull/374
+- https://github.com/lathiat/avahi/pull/341
+- https://github.com/lathiat/avahi/pull/307
+- https://github.com/lathiat/avahi/pull/293
+- https://github.com/lathiat/avahi/pull/198
