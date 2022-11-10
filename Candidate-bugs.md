@@ -1,0 +1,15 @@
+# Candidate bug fixes
+
+Reviewed by @pemensik
+
+- https://github.com/lathiat/avahi/pull/376
+- https://github.com/lathiat/avahi/pull/312 - Used on Fedora [for a long time](https://src.fedoraproject.org/rpms/avahi/c/dd53bfdcda4eceedd14ffc710ec07919891ce738?branch=rawhide)
+- https://github.com/lathiat/avahi/pull/377
+- https://github.com/lathiat/avahi/pull/384
+- https://github.com/lathiat/avahi/pull/309
+- https://github.com/lathiat/avahi/pull/282
+
+# new features
+
+- https://github.com/lathiat/avahi/pull/152
+-
