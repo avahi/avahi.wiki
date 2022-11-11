@@ -20,3 +20,4 @@ Reviewed by @pemensik
 - https://github.com/lathiat/avahi/pull/152
 - https://github.com/lathiat/avahi/pull/204
 - https://github.com/lathiat/avahi/pull/292
+- https://github.com/lathiat/avahi/pull/96
