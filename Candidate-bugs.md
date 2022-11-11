@@ -8,7 +8,7 @@ Reviewed by @pemensik
 - https://github.com/lathiat/avahi/pull/377
 - https://github.com/lathiat/avahi/pull/384
 - https://github.com/lathiat/avahi/pull/330 - [CVE-2021-3468](https://github.com/advisories/GHSA-43rm-fv4g-cmj8)!
-- https://github.com/lathiat/avahi/pull/309
+- https://github.com/lathiat/avahi/pull/309 - self-conflict, important
 - https://github.com/lathiat/avahi/pull/282
 - https://github.com/lathiat/avahi/pull/136
 - https://github.com/lathiat/avahi/pull/138
